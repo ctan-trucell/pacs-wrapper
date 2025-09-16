@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "pacs-wrapper",
+    "slug": "pacs-wrapper",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/voyager.png",
+    "scheme": "pacswrapper",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.h5swfcf6.pacswrapper",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/voyager.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.h5swfcf6.pacswrapper"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/voyager.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/voyager.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#000000"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8f80eb86-c7df-4b86-ab7c-3e00cde52402"
+      }
+    }
+  }
+}
